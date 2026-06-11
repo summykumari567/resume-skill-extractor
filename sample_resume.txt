@@ -1,0 +1,11 @@
+Summy Kumari
+
+Skills:
+Python
+Machine Learning
+Git
+SQL
+
+Projects:
+AI Chatbot
+QR Code Generator
